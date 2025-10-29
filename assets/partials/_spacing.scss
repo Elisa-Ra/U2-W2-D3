@@ -1,0 +1,13 @@
+@mixin padding {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    padding-left: 100px;
+    padding-right: 100px;
+}
+@mixin margin {
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+@mixin btn-pad {
+    padding:10px;
+}

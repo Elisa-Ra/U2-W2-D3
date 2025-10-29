@@ -1,0 +1,13 @@
+@use './colors' as *;
+@use './font' as *;
+
+
+
+@mixin title {
+  color: $colore-titolo;
+  font: {
+    family: $font;
+    size: $sizes4;
+  }
+}
+

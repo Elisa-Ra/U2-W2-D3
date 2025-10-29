@@ -1,0 +1,60 @@
+@use './partials/reset' as *;
+@use './partials/mixins' as *;
+@use './partials/spacing' as *;
+@use './partials/animations' as *;
+@use './partials/buttons' as *;
+@use './partials/colors' as *;
+@use './partials/font' as *;
+
+.title-big {
+    @include title;
+}
+.hero {
+    display: flex;
+    background-color: $bg_hero;
+    justify-content: space-between;
+    @include padding;
+    p {
+        color:$testo;
+        @include margin;
+    }
+}
+header {
+    background-color: $bg_hero;
+    color:$testo;
+}
+
+nav {
+display: flex;
+align-items: center;
+justify-content: space-between;
+@include padding;
+h1{
+    font-size: $sizes3;
+    color:$colore-titolo;
+    font-weight: bold;
+}
+}
+
+ul {
+  display: flex;
+  justify-content: space-between;
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  margin: 0 1rem;
+}
+
+a {
+  text-decoration: none;
+  color: $testo;
+}
+
+.flex-div{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 100px;
+    margin-bottom: 100px;
+}

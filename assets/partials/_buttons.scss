@@ -1,0 +1,13 @@
+@use './mixins' as *;
+@use './colors' as *;
+@use './spacing' as *;
+
+@each $single-color in $bottone {
+  .btn-#{index($bottone, $single-color)} {
+    background-color: $single-color;
+    color:$testo;
+    border:none;
+    border-radius: 5px;
+    @include btn-pad;
+  }
+}
